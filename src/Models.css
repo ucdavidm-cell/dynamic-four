@@ -1,39 +1,56 @@
-.container {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 20px;
-  font-family: sans-serif;
-} 
-
-
-.grid {
+.models-page {
+  padding: 35px;
+  text-align: center;
+}
+.models-page h1 {
+  font-size: 38px;
+  color: #183e58;
+}
+.models-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 20px;
-} 
-
-
-.card { 
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  overflow: hidden;
-} 
-
-
-.card-img { 
-  height: 220px;
+  margin-top: 35px;
+}
+.model-card {
+  background: #f3f5f6;
+  padding: 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.model-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px #0002;
+}
+.hoodie-model {
+  height: 180px;
+  border-radius: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
   color: white;
   font-weight: bold;
-  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
-} 
-
-
-.card-info {
-  display: flex;
-  justify-content: space-between;
-  padding: 15px;
-  background: #fff; 
-} 
+  letter-spacing: 2px;
+}
+.model-card button,
+.selected-hoodie button {
+  background: #183e58;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.model-card button:hover,
+.selected-hoodie button:hover {
+  background: #26749a;
+}
+.selected-hoodie {
+  margin-top: 35px;
+}
+@media (max-width: 700px) {
+  .models-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
